@@ -27,11 +27,33 @@ export const projects: Project[] = [
     title: "SSR-кэш и ISR для топ-страниц",
     tagline: "Сми2 · infra",
     description:
-      "Стратегии revalidate и on-demand ISR. TTFB горячих страниц упал с ~600 мс до ~180 мс, LCP под 2 с на 75-м перцентиле по Vercel Analytics.",
-    stack: ["Next.js App Router", "ISR", "Edge runtime", "Vercel"],
+      "Стратегии revalidate и on-demand ISR. TTFB горячих страниц упал с ~600 мс до ~180 мс, LCP под 2 с на 75-м перцентиле.",
+    stack: ["Next.js", "ISR", "SSR-кэш", "TypeScript"],
     year: "2025",
     kind: "SSR / Infra",
     accent: "cyan",
+  },
+  {
+    id: "sm2-bff",
+    title: "BFF-слой для ленты",
+    tagline: "Сми2 · backend",
+    description:
+      "Собрал BFF на Node.js с кэшем в Redis: клиент делает один запрос вместо 5–6. Время ответа API ленты сократилось с 450 до 90 мс.",
+    stack: ["Node.js", "Redis", "Next.js", "TypeScript"],
+    year: "2025",
+    kind: "Backend",
+    accent: "lime",
+  },
+  {
+    id: "sm2-push",
+    title: "Сервис push-уведомлений",
+    tagline: "Сми2 · backend",
+    description:
+      "Написал сервис рассылки на NestJS с очередями BullMQ. Срочные новости доставляются за 20 секунд вместо 5 минут, CTR вырос с 3,1% до 4,7%.",
+    stack: ["NestJS", "BullMQ", "Redis", "TypeScript"],
+    year: "2025",
+    kind: "Backend",
+    accent: "violet",
   },
   {
     id: "sm2-webview",
@@ -46,11 +68,11 @@ export const projects: Project[] = [
   },
   {
     id: "joy-admin",
-    title: "Миграция админки на App Router",
+    title: "Перевод админки на SPA",
     tagline: "Joy Dev · e-commerce",
     description:
-      "Перевёл внутреннюю админ-панель с CRA на Next.js App Router. Redux Saga → TanStack Query + Zustand. Кодбаза ужалась на ~30%.",
-    stack: ["Next.js", "TanStack Query", "Zustand", "Radix UI"],
+      "Перевёл внутреннюю админ-панель с Next.js на SPA. Redux Saga → TanStack Query + Zustand. Кодовая база сократилась на ~30%.",
+    stack: ["React", "Vite", "React Router", "TanStack Query", "Zustand"],
     year: "2024",
     kind: "Migration",
     accent: "lime",

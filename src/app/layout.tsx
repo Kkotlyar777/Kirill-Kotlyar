@@ -25,10 +25,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kirill Kotlyar — Frontend Developer",
+  title: "Kirill Kotlyar — Fullstack Developer",
   description:
-    "Middle Frontend разработчик. React, Next.js, TypeScript. SSR/SSG, производительность, сложные интерфейсы.",
+    "Middle Fullstack-разработчик. React, Next.js, TypeScript, Node.js, NestJS. SSR/SSG, производительность, сложные интерфейсы.",
   keywords: [
+    "fullstack",
     "frontend",
     "developer",
     "react",
@@ -39,8 +40,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Kirill Kotlyar" }],
   openGraph: {
-    title: "Kirill Kotlyar — Frontend Developer",
-    description: "React · Next.js · TypeScript",
+    title: "Kirill Kotlyar — Fullstack Developer",
+    description: "React · Next.js · TypeScript · Node.js",
     type: "website",
     locale: "ru_RU",
   },

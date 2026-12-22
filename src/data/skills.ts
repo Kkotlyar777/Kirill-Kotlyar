@@ -17,12 +17,16 @@ export const skillCategories: SkillCategory[] = [
     items: ["TanStack Query", "Redux Toolkit", "RTK Query", "Zustand", "React Hook Form", "Zod"],
   },
   {
+    title: "Backend",
+    items: ["NestJS", "PostgreSQL", "Prisma", "Redis", "BullMQ", "REST API", "WebSocket"],
+  },
+  {
     title: "Testing & Quality",
     items: ["Jest", "React Testing Library", "Playwright", "ESLint"],
   },
   {
     title: "Infrastructure",
-    items: ["Git", "GitLab CI", "Docker Compose", "Linux", "Vercel"],
+    items: ["Git", "GitLab CI", "Docker", "Kubernetes", "Sentry", "Grafana", "Linux", "Vercel"],
   },
 ];
 
@@ -42,6 +46,9 @@ export const marqueeSkills = [
   "Storybook",
   "GSAP",
   "Node.js",
+  "NestJS",
+  "PostgreSQL",
+  "Redis",
   "Docker",
   "GitLab CI",
   "Radix UI",

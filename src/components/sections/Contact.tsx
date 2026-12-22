@@ -2,7 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { ArrowUpRight, Copy, Mail, Send, Github, Briefcase, Download } from "lucide-react";
+import { ArrowUpRight, Copy, Mail, Send, Github, Briefcase } from "lucide-react";
 import { useState } from "react";
 import { profile } from "@/data/profile";
 
@@ -101,7 +101,7 @@ export default function Contact() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 max-w-xl text-base text-ink-muted md:text-lg"
         >
-          Открыт к офферам на Middle Frontend, проектной занятости и фрилансу. Отвечаю в течение дня.
+          Открыт к офферам на Middle Fullstack, проектной занятости и фрилансу. Отвечаю в течение дня.
         </motion.p>
 
         <div className="mt-10 flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row">
@@ -124,21 +124,6 @@ export default function Contact() {
               size={22}
               className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
             />
-          </motion.a>
-
-          <motion.a
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true, margin: "-10%" }}
-            transition={{ duration: 0.6, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            whileHover={{ scale: 1.04 }}
-            href={profile.resume}
-            download
-            data-cursor-label="Скачать"
-            className="group relative inline-flex items-center gap-3 rounded-full border border-line bg-bg-elevated px-8 py-5 font-display text-lg font-semibold text-ink transition-colors hover:border-white/30 md:text-xl"
-          >
-            <Download size={20} />
-            Резюме PDF
           </motion.a>
         </div>
 

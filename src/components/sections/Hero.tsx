@@ -48,7 +48,7 @@ export default function Hero() {
           <span className="flex items-center gap-2">
             <MapPin size={12} /> {profile.location}
           </span>
-          <span>frontend / next.js · {profile.yearsOfExperience}+ years</span>
+          <span>fullstack / next.js · {profile.yearsOfExperience}+ years</span>
         </motion.div>
 
         <div className="relative">
@@ -75,7 +75,7 @@ export default function Hero() {
         >
           <div className="max-w-2xl">
             <p className="text-lg text-ink-muted md:text-xl">
-              <span className="text-ink">Frontend-разработчик</span> c фокусом на React, Next.js и
+              <span className="text-ink">Fullstack-разработчик</span> с фокусом на фронтенд: React, Next.js и
               производительность. Делаю интерфейсы, которые ощущаются так, как выглядят.
             </p>
           </div>
