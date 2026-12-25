@@ -1,76 +1,38 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
-import SmoothScroll from "@/components/layout/SmoothScroll";
-import Cursor from "@/components/ui/Cursor";
-import ScrollProgress from "@/components/ui/ScrollProgress";
-import Navigation from "@/components/layout/Navigation";
+import { Geologica, Golos_Text } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin", "cyrillic"],
-  variable: "--font-sans",
-  display: "swap",
-});
+const text = Golos_Text({ subsets: ["latin", "cyrillic"], variable: "--font-text", display: "swap" });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-});
+const show = Geologica({ subsets: ["latin", "cyrillic"], variable: "--font-show", display: "swap" });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-});
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {
-  title: "Kirill Kotlyar — Fullstack Developer",
+  metadataBase: host ? new URL(`https://${host}`) : undefined,
+  title: "Kirill Kotlyar, fullstack-разработчик",
   description:
-    "Middle Fullstack-разработчик. React, Next.js, TypeScript, Node.js, NestJS. SSR/SSG, производительность, сложные интерфейсы.",
-  keywords: [
-    "fullstack",
-    "frontend",
-    "developer",
-    "react",
-    "next.js",
-    "typescript",
-    "Kirill Kotlyar",
-    "Котляр Кирилл",
-  ],
+    "Middle Fullstack Developer с фокусом на фронтенд: React, Next.js, TypeScript, Node.js. Опыт в цифрах, стек и контакты.",
   authors: [{ name: "Kirill Kotlyar" }],
   openGraph: {
-    title: "Kirill Kotlyar — Fullstack Developer",
-    description: "React · Next.js · TypeScript · Node.js",
+    title: "Kirill Kotlyar, fullstack-разработчик",
+    description: "Fullstack-разработчик с упором на фронтенд. Опыт, стек и контакты.",
     type: "website",
     locale: "ru_RU",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#07070b",
+  themeColor: "#0f0b09",
+  colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="ru"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
-    >
-      <body className="cursor-none">
-        <Cursor />
-        <ScrollProgress />
-        <Navigation />
-        <SmoothScroll>
-          <main className="relative noise">{children}</main>
-        </SmoothScroll>
-      </body>
+    <html lang="ru" className={`${text.variable} ${show.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
